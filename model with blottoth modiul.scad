@@ -21,8 +21,8 @@
 //PART_TO_RENDER = "all_preview";        // Full assembled robot view
 //PART_TO_RENDER = "exploded_view";   // Parts pulled apart to see assembly fit
  //PART_TO_RENDER = "front_cutaway";   // Front sliced off (look inside from front)
-//PART_TO_RENDER = "back_cutaway";    // Back sliced off (look inside from rear)
- PART_TO_RENDER = "side_cutaway";    // Left half sliced off (see speaker, mic, BT, ESP, LiPo)
+PART_TO_RENDER = "back_cutaway";    // Back sliced off (look inside from rear)
+// PART_TO_RENDER = "side_cutaway";    // Left half sliced off (see speaker, mic, BT, ESP, LiPo)
 // PART_TO_RENDER = "side_cutaway_r";  // Right half sliced off (see capacitor & switch side)
 // PART_TO_RENDER = "top_cutaway";     // Top sliced off (look down into torso/head)
 
